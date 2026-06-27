@@ -1,0 +1,1 @@
+-wto "18bac6f9ea0441e4bbaa6cb93389b901" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" -L "xpm" --snapshot "binary_to_bcd_12bit_behav" "xil_defaultlib.binary_to_bcd_12bit" "xil_defaultlib.glbl" -log "elaborate.log" 

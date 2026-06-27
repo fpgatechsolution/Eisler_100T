@@ -1,0 +1,111 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Fri Jun 26 12:19:10 2026
+| Host         : DESKTOP-5PK1JJ3 running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file system_wrapper_control_sets_placed.rpt
+| Design       : system_wrapper
+| Device       : xc7a100t
+-------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    33 |
+|    Minimum number of control sets                        |    33 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |   109 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    33 |
+| >= 0 to < 4        |     2 |
+| >= 4 to < 6        |     4 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     4 |
+| >= 10 to < 12      |     6 |
+| >= 12 to < 14      |     1 |
+| >= 14 to < 16      |     3 |
+| >= 16              |    13 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |             375 |          123 |
+| No           | No                    | Yes                    |               3 |            2 |
+| No           | Yes                   | No                     |             124 |           37 |
+| Yes          | No                    | No                     |             144 |           48 |
+| Yes          | No                    | Yes                    |              14 |            3 |
+| Yes          | Yes                   | No                     |             111 |           29 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++-----------------------------------------------------+---------------------------------------------------------------------------+-----------------------------------------------------------------------------+------------------+----------------+--------------+
+|                     Clock Signal                    |                               Enable Signal                               |                               Set/Reset Signal                              | Slice Load Count | Bel Load Count | Bels / Slice |
++-----------------------------------------------------+---------------------------------------------------------------------------+-----------------------------------------------------------------------------+------------------+----------------+--------------+
+|  system_i/csi2_d_phy_rx_0/U0/clock_system_inst/pclk |                                                                           |                                                                             |                1 |              1 |         1.00 |
+|  system_i/clock_divider_0/inst/clk_out_BUFG         |                                                                           | rst_0_IBUF                                                                  |                2 |              3 |         1.50 |
+|  system_i/clk_wiz_0/inst/clk_out1                   | system_i/csi2_d_phy_rx_0/U0/clock_system_inst/curr_delay                  |                                                                             |                2 |              5 |         2.50 |
+|  system_i/clk_wiz_0/inst/clk_out1                   | system_i/csi2_d_phy_rx_0/U0/clock_system_inst/end_dly_0                   |                                                                             |                2 |              5 |         2.50 |
+|  system_i/clk_wiz_0/inst/clk_out1                   | system_i/csi2_d_phy_rx_0/U0/clock_system_inst/start_dly_1                 |                                                                             |                1 |              5 |         5.00 |
+|  system_i/clk_wiz_0/inst/clk_out1                   | system_i/csi2_d_phy_rx_0/U0/clock_system_inst/sum_dly                     |                                                                             |                2 |              5 |         2.50 |
+|  system_i/csi2_d_phy_rx_0/U0/clock_system_inst/CLK  | system_i/csi_to_axis_0/U0/lane_align_inst/data_shift[1]_0                 |                                                                             |                3 |              8 |         2.67 |
+|  system_i/csi2_d_phy_rx_0/U0/clock_system_inst/CLK  | system_i/csi_to_axis_0/U0/parser_inst/packet_size[15]_i_1_n_0             |                                                                             |                2 |              8 |         4.00 |
+|  system_i/csi2_d_phy_rx_0/U0/clock_system_inst/CLK  | system_i/csi_to_axis_0/U0/lane_align_inst/to_cnt[0]_2                     | system_i/csi_to_axis_0/U0/lane_align_inst/p_5_out[0]                        |                2 |              8 |         4.00 |
+|  system_i/csi2_d_phy_rx_0/U0/clock_system_inst/CLK  | system_i/csi_to_axis_0/U0/lane_align_inst/to_cnt[1]_1                     | system_i/csi_to_axis_0/U0/lane_align_inst/p_5_out[1]                        |                2 |              8 |         4.00 |
+|  system_i/csi2_d_phy_rx_0/U0/clock_system_inst/CLK  | system_i/csi_to_axis_0/U0/parser_inst/m_axis_tvalid                       | system_i/csi2dvp_0/inst/valid_neg                                           |                2 |             10 |         5.00 |
+|  system_i/clk_wiz_1/inst/clk_out1                   |                                                                           | system_i/rgb2dvi_0/U0/DataEncoders[0].DataEncoder/pDataOutRaw[9]_i_1__1_n_0 |                3 |             10 |         3.33 |
+|  system_i/clk_wiz_1/inst/clk_out1                   | system_i/csi2dvp_0/inst/vdata[9]_i_1_n_0                                  | system_i/csi2dvp_0/inst/frame_start_pos                                     |                4 |             10 |         2.50 |
+|  clk_in1_0_IBUF                                     |                                                                           |                                                                             |                3 |             11 |         3.67 |
+|  system_i/clk_wiz_1/inst/clk_out1                   |                                                                           | system_i/csi2dvp_0/inst/frame_start_pos                                     |                5 |             11 |         2.20 |
+|  system_i/clk_wiz_1/inst/clk_out1                   | system_i/bayer2rgb_0/inst/addra[10]_i_2_n_0                               | system_i/bayer2rgb_0/inst/addra[10]_i_1_n_0                                 |                3 |             11 |         3.67 |
+|  system_i/clk_wiz_0/inst/clk_out1                   | system_i/csi2_d_phy_rx_0/U0/clock_system_inst/wait_cnt                    | system_i/csi2_d_phy_rx_0/U0/clock_system_inst/dly_gen.wait_cnt[12]_i_1_n_0  |                3 |             13 |         4.33 |
+|  system_i/clock_divider_0/inst/clk_out_BUFG         | system_i/i2c_send_0/inst/counter[6]_i_1_n_0                               | rst_0_IBUF                                                                  |                3 |             14 |         4.67 |
+|  system_i/clk_wiz_0/inst/clk_out1                   |                                                                           |                                                                             |                6 |             14 |         2.33 |
+|  system_i/clk_wiz_1/inst/clk_out1                   | system_i/csi2dvp_0/inst/vid_active_video                                  | system_i/csi2dvp_0/inst/unpack_cnt                                          |                4 |             15 |         3.75 |
+|  system_i/csi2_d_phy_rx_0/U0/clock_system_inst/CLK  | system_i/csi_to_axis_0/U0/parser_inst/transfer_cnt[15]_i_2_n_0            | system_i/csi_to_axis_0/U0/parser_inst/transfer_cnt[15]_i_1_n_0              |                4 |             16 |         4.00 |
+|  system_i/csi2_d_phy_rx_0/U0/clock_system_inst/CLK  | system_i/csi_to_axis_0/U0/parser_inst/packet_size[7]                      |                                                                             |                4 |             16 |         4.00 |
+| ~system_i/csi2_d_phy_rx_0/U0/clock_system_inst/CLK  |                                                                           |                                                                             |                4 |             17 |         4.25 |
+|  system_i/clk_wiz_0/inst/clk_out1                   |                                                                           | system_i/csi2_d_phy_rx_0/U0/clock_system_inst/dly_gen.acc_cnt[19]_i_1_n_0   |                5 |             19 |         3.80 |
+|  system_i/clk_wiz_0/inst/clk_out1                   | system_i/csi2_d_phy_rx_0/U0/clock_system_inst/dly_gen.acc_val[0]_i_1_n_0  | system_i/csi2_d_phy_rx_0/U0/clock_system_inst/dly_gen.acc_cnt[19]_i_1_n_0   |                5 |             20 |         4.00 |
+|  system_i/clk_wiz_0/inst/clk_out1                   | system_i/csi2_d_phy_rx_0/U0/clock_system_inst/dly_gen.acc_cnt[19]_i_1_n_0 |                                                                             |                6 |             20 |         3.33 |
+|  system_i/clk_wiz_1/inst/clk_out1                   | system_i/bayer2rgb_0/inst/color_r[9]_i_1_n_0                              |                                                                             |                8 |             24 |         3.00 |
+|  system_i/clock_divider_0/inst/clk_out_BUFG         |                                                                           |                                                                             |               16 |             25 |         1.56 |
+|  system_i/clk_wiz_1/inst/clk_out1                   |                                                                           | system_i/rgb2dvi_0/U0/DataEncoders[0].DataEncoder/SR[0]                     |               13 |             32 |         2.46 |
+|  system_i/csi2_d_phy_rx_0/U0/clock_system_inst/CLK  | system_i/csi2_d_phy_rx_0/U0/dl0_rxvalidhs                                 |                                                                             |               18 |             48 |         2.67 |
+|  system_i/clock_divider_0/inst/clk_out_BUFG         |                                                                           | system_i/i2c_send_0/inst/load_shr_reg_n_0                                   |               11 |             52 |         4.73 |
+|  system_i/csi2_d_phy_rx_0/U0/clock_system_inst/CLK  |                                                                           |                                                                             |               35 |            121 |         3.46 |
+|  system_i/clk_wiz_1/inst/clk_out1                   |                                                                           |                                                                             |               58 |            198 |         3.41 |
++-----------------------------------------------------+---------------------------------------------------------------------------+-----------------------------------------------------------------------------+------------------+----------------+--------------+
+
+

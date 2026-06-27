@@ -1,0 +1,729 @@
+/*
+
+Xilinx Vivado v2020.2 (64-bit) [Major: 2020, Minor: 2]
+SW Build: 3064766 on Wed Nov 18 09:12:45 MST 2020
+IP Build: 3064653 on Wed Nov 18 14:17:31 MST 2020
+
+Process ID (PID): 80852
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Thu Jun 25 18:32:01 IST 2026
+Time zone: 	India Standard Time (Asia/Calcutta)
+
+OS: Windows 10
+OS Version: 10.0
+OS Architecture: amd64
+Available processors (cores): 8
+
+Screen size: 1920x1080
+Screen resolution (DPI): 125
+Available screens: 1
+Default font: family=Segoe UI,name=Segoe UI,style=plain,size=15
+Scale size: 19
+
+Java version: 	11.0.2 64-bit
+Java home: 	C:/Xilinx/Vivado/2020.2/tps/win64/jre11.0.2
+Java executable location: 	C:/Xilinx/Vivado/2020.2/tps/win64/jre11.0.2/bin/java.exe
+Java initial memory (-Xms): 	128 MB
+Java maximum memory (-Xmx):	 3 GB
+
+
+User name: 	Dell
+User home directory: C:/Users/Dell
+User working directory: C:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST
+User country: 	IN
+User language: 	en
+User locale: 	en_IN
+
+RDI_BASEROOT: C:/Xilinx/Vivado
+HDI_APPROOT: C:/Xilinx/Vivado/2020.2
+RDI_DATADIR: C:/Xilinx/Vivado/2020.2/data
+RDI_BINDIR: C:/Xilinx/Vivado/2020.2/bin
+
+Vivado preferences file location: C:/Users/Dell/AppData/Roaming/Xilinx/Vivado/2020.2/vivado.xml
+Vivado preferences directory: C:/Users/Dell/AppData/Roaming/Xilinx/Vivado/2020.2/
+Vivado layouts directory: C:/Users/Dell/AppData/Roaming/Xilinx/Vivado/2020.2/data/layouts
+PlanAhead jar file location: 	C:/Xilinx/Vivado/2020.2/lib/classes/planAhead.jar
+Vivado log file location: 	C:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/vivado.log
+Vivado journal file location: 	C:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/vivado.jou
+Engine tmp dir: 	C:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/.Xil/Vivado-80852-DESKTOP-5PK1JJ3
+
+Xilinx Environment Variables
+----------------------------
+XILINX: C:/Xilinx/Vivado/2020.2/ids_lite/ISE
+XILINX_DSP: C:/Xilinx/Vivado/2020.2/ids_lite/ISE
+XILINX_HLS: C:/Xilinx/Vitis_HLS/2020.2
+XILINX_PLANAHEAD: C:/Xilinx/Vivado/2020.2
+XILINX_SDK: C:/Xilinx/Vitis/2020.2
+XILINX_VITIS: C:/Xilinx/Vitis/2020.2
+XILINX_VIVADO: C:/Xilinx/Vivado/2020.2
+XILINX_VIVADO_HLS: C:/Xilinx/Vivado/2020.2
+
+
+GUI allocated memory:	154 MB
+GUI max memory:		3,072 MB
+Engine allocated memory: 1,083 MB
+
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+// TclEventType: PROJECT_OPEN_DIALOG
+// [GUI Memory]: 92 MB (+94232kb) [00:00:16]
+// [Engine Memory]: 1,083 MB (+983890kb) [00:00:16]
+// bz (cr):  Open Project : addNotify
+// Opening Vivado Project: C:\Users\Dell\Documents\projects\eisler_100t\EISLER_A7_TEST\project_1.xpr. Version: Vivado v2020.2 
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// Tcl Message: open_project C:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/project_1.xpr 
+// HMemoryUtils.trashcanNow. Engine heap size: 1,083 MB. GUI used memory: 55 MB. Current time: 6/25/26, 6:32:02 PM IST
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_CURRENT
+// TclEventType: MSGMGR_REFRESH_MSG
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 110 MB (+13767kb) [00:00:26]
+// WARNING: HEventQueue.dispatchEvent() is taking  6091 ms.
+// Tcl Message: open_project C:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/project_1.xpr 
+// Tcl Message: INFO: [Project 1-313] Project file moved from 'D:/pcb/16_EISLER_A7_V1/fpga/EISLER_A7_TEST' since last save. 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories 
+// Tcl Message: INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2020.2/data/ip'. 
+// Project name: project_1; location: C:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST; part: xc7a35tcsg324-1
+// Tcl Message: open_project: Time (s): cpu = 00:00:38 ; elapsed = 00:00:16 . Memory (MB): peak = 1101.402 ; gain = 0.000 
+dismissDialog("Open Project"); // bz
+// [GUI Memory]: 117 MB (+2003kb) [00:00:33]
+// Tcl Command: 'rdi::info_commands {device::*}'
+// Tcl Command: 'rdi::info_commands {debug::*}'
+// Tcl Command: 'rdi::info_commands {*}'
+selectButton(RDIResourceCommand.RDICommands_SETTINGS, "xc7a35tcsg324-1"); // h
+// Tcl Message: update_compile_order -fileset sources_1 
+selectButton(RDIResourceCommand.RDICommands_SETTINGS, "xc7a35tcsg324-1"); // h
+// Run Command: RDIResourceCommand.RDICommands_SETTINGS
+// d (cr): Settings: addNotify
+// WARNING: HEventQueue.dispatchEvent() is taking  1066 ms.
+selectButton(PAResourceQtoS.SettingsProjectGeneralPage_CHOOSE_DEVICE_FOR_YOUR_PROJECT, (String) null); // t
+// [GUI Memory]: 131 MB (+8247kb) [00:00:45]
+// c (d): Select Device: addNotify
+// WARNING: HEventQueue.dispatchEvent() is taking  1158 ms.
+// Elapsed time: 63 seconds
+selectTable(PAResourceEtoH.FPGAChooser_FPGA_TABLE, "xc7a100tcsg324-1 ; 324 ; 210 ; 63400 ; 126800 ; 135 ; 0 ; 240 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 1 ; 6 ;  ;  ;  ;  ;  ; 0.95 ; 0.95 ; 1.05", 281, "xc7a100tcsg324-1", 0); // w
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+dismissDialog("Select Device"); // c
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+// A (cr): Create New Run: addNotify
+// [GUI Memory]: 145 MB (+7945kb) [00:01:53]
+selectButton(RDIResource.BaseDialog_YES, "Yes"); // a
+// b (cr): Create Run: addNotify
+dismissDialog("Create New Run"); // A
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+// Tcl Command: 'copy_run -name synth_1_copy_2 [get_runs synth_1] '
+// bz (cr):  Copy Run : addNotify
+// TclEventType: RUN_ADD
+// WARNING: HEventQueue.dispatchEvent() is taking  1070 ms.
+// Tcl Message: copy_run -name synth_1_copy_2 [get_runs synth_1]  
+// TclEventType: RUN_OPTIONS_MODIFIED
+// TclEventType: RUN_MODIFY
+// TclEventType: REPORT_CREATED
+// TclEventType: REPORT_MODIFY
+// Tcl Message: synth_1_copy_2 
+// bz (cr):  Change Settings : addNotify
+dismissDialog("Copy Run"); // bz
+// TclEventType: RUN_MODIFY
+// Tcl Message: set_property part xc7a100tcsg324-1 [current_project] 
+// TclEventType: RUN_MODIFY
+// TclEventType: CREATE_IP_CATALOG
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: PART_MODIFIED
+// WARNING: HEventQueue.dispatchEvent() is taking  1166 ms.
+dismissDialog("Change Settings"); // bz
+dismissDialog("Settings"); // d
+selectTreeTable(PAResourceEtoH.ExpRunTreePanel_EXP_RUN_TREE_TABLE, "design_1_clk_wiz_0_0_synth_1 ; design_1_clk_wiz_0_0 ; Synthesis Out-of-date ;  ;  ;  ;  ;  ;  ;  ; 0 ; 0 ; 0.0 ; 0 ; 0 ; Mon Oct 07 16:23:50 IST 2024 ; 00:01:00 ; Vivado Synthesis Defaults (Vivado Synthesis 2020) ; Vivado Synthesis Default Reports (Vivado Synthesis 2020) ; xc7a100tcsg324-1 ; Vivado Synthesis Defaults", 5, "Off", 4, false); // az
+// PAPropertyPanels.initPanels (design_1_clk_wiz_0_0_synth_1) elapsed time: 0.3s
+// [GUI Memory]: 156 MB (+4027kb) [00:02:09]
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, TOP(BEHAVIORAL) (top.vhd)]", 1, true); // D - Node
+collapseTreeTable(PAResourceEtoH.ExpRunTreePanel_EXP_RUN_TREE_TABLE, "synth_1 ; constrs_1 ; Synthesis Out-of-date ;  ;  ;  ;  ;  ;  ;  ; 353 ; 424 ; 0.0 ; 0 ; 0 ; Tue Oct 08 16:57:08 IST 2024 ; 00:00:56 ; Vivado Synthesis Defaults (Vivado Synthesis 2020) ; Vivado Synthesis Default Reports (Vivado Synthesis 2020) ; xc7a100tcsg324-1 ; Vivado Synthesis Defaults", 0); // az
+selectTreeTable(PAResourceEtoH.ExpRunTreePanel_EXP_RUN_TREE_TABLE, "synth_1_copy_2 ; constrs_1 ; Not started ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ; Vivado Synthesis Defaults (Vivado Synthesis 2020) ; Vivado Synthesis Default Reports (Vivado Synthesis 2020) ; xc7a35tcsg324-1 ; Vivado Synthesis Defaults", 2, "synth_1_copy_2", 0, false); // az
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Generate Bitstream]", 20, false); // u
+// Run Command: PAResourceCommand.PACommandNames_RUN_BITGEN
+// A (cr): Synthesis is Out-of-date: addNotify
+selectButton(RDIResource.BaseDialog_YES, "Yes"); // a
+// bz (cr):  Resetting Runs : addNotify
+// TclEventType: RUN_MODIFY
+dismissDialog("Synthesis is Out-of-date"); // A
+// TclEventType: RUN_RESET
+// TclEventType: RUN_STATUS_CHANGE
+// Tcl Message: reset_run synth_1 
+// TclEventType: RUN_RESET
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_RESET
+// Tcl Message: reset_run design_1_clk_wiz_0_0_synth_1 
+// TclEventType: RUN_RESET
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+// 'cA' command handler elapsed time: 5 seconds
+dismissDialog("Resetting Runs"); // bz
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: launch_runs impl_1 -to_step write_bitstream -jobs 4 
+// bz (cr):  Generate Bitstream : addNotify
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_MODIFY
+// Tcl Message: [Thu Jun 25 18:34:16 2026] Launched design_1_clk_wiz_0_0_synth_1, synth_1... Run output will be captured here: design_1_clk_wiz_0_0_synth_1: C:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/project_1.runs/design_1_clk_wiz_0_0_synth_1/runme.log synth_1: C:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/project_1.runs/synth_1/runme.log 
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_STATUS_CHANGE
+// Tcl Message: [Thu Jun 25 18:34:17 2026] Launched impl_1... Run output will be captured here: C:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/project_1.runs/impl_1/runme.log 
+dismissDialog("Generate Bitstream"); // bz
+// TclEventType: RUN_STATUS_CHANGE
+// PAPropertyPanels.initPanels (synth_1_copy_2) elapsed time: 0.2s
+// WARNING: HTimer (FileMgr Design Graph Update Timer) is taking 425ms to process. Increasing delay to 3000 ms.
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// RDIResource.RDIViews_PROPERTIES: Synthesis Run Properties: close view
+// Elapsed time: 86 seconds
+selectTreeTable(PAResourceEtoH.ExpRunTreePanel_EXP_RUN_TREE_TABLE, "synth_1 ; constrs_1 ; Running synth_design... ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ;  ; Thu Jun 25 18:34:43 IST 2026 ; 00:01:00 ; Vivado Synthesis Defaults (Vivado Synthesis 2020) ; Vivado Synthesis Default Reports (Vivado Synthesis 2020) ; xc7a100tcsg324-1 ; Vivado Synthesis Defaults", 0, "synth_1", 0, true); // az - Node
+// WARNING: HTimer (ActiveMsgMonitor Process Messages Timer) is taking 308ms to process. Increasing delay to 2000 ms.
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// WARNING: HTimer (ExpRunMgr Pending Runs Timer) is taking 684ms to process. Increasing delay to 3000 ms.
+// ag (cr): Bitstream Generation Completed: addNotify
+// HMemoryUtils.trashcanNow. Engine heap size: 1,083 MB. GUI used memory: 95 MB. Current time: 6/25/26, 7:02:04 PM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  6063057 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 6063531 ms. Increasing delay to 18190593 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 1,083 MB. GUI used memory: 86 MB. Current time: 6/25/26, 9:10:10 PM IST
+// Elapsed time: 9290 seconds
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel"); // a
+dismissDialog("Bitstream Generation Completed"); // ag
+// Elapsed time: 186 seconds
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 2); // D
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1, top.xdc]", 4, false); // D
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1, top.xdc]", 4, false); // D
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1, top.xdc]", 4, false, false, false, false, false, true); // D - Double Click
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "top.xdc", 1); // m
+selectTab((HResource) null, "PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "top.xdc", 1, false, true); // m - Double Click
+maximizeView(PAResourceOtoP.PAViews_BASE_WORKSPACE, "BaseWorkspace"); // N
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 3106 ms. Increasing delay to 3000 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 87 MB. Current time: 6/25/26, 9:40:12 PM IST
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 85 MB. Current time: 6/25/26, 10:10:15 PM IST
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 86 MB. Current time: 6/25/26, 10:40:18 PM IST
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 1829 ms. Increasing delay to 4000 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  10801017 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  3779 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 86 MB. Current time: 6/26/26, 2:00:19 AM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  28923863 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 86 MB. Current time: 6/26/26, 10:02:39 AM IST
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 2349 ms. Increasing delay to 5000 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 86 MB. Current time: 6/26/26, 10:32:34 AM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  5110 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1629 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 7398 ms. Increasing delay to 6000 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 86 MB. Current time: 6/26/26, 11:02:38 AM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  1097 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 86 MB. Current time: 6/26/26, 11:32:40 AM IST
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 86 MB. Current time: 6/26/26, 12:02:43 PM IST
+// WARNING: HEventQueue.dispatchEvent() is taking  3242 ms.
+// WARNING: HSwingWorker (Monitor File Timestamp Swing Worker) is taking 3075 ms to process. Increasing delay to 2000 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 86 MB. Current time: 6/26/26, 12:32:44 PM IST
+// Elapsed time: 56032 seconds
+unMinimizeFrame(PAResourceOtoP.PAViews_SOURCES, "Sources"); // az
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, TOP(BEHAVIORAL) (top.vhd)]", 1, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, TOP(BEHAVIORAL) (top.vhd)]", 1, true, false, false, false, false, true); // D - Double Click - Node
+selectCodeEditor("top.vhd", 686, 343); // bP
+selectCodeEditor("top.vhd", 235, 362); // bP
+selectCodeEditor("top.vhd", 198, 339); // bP
+selectCodeEditor("top.vhd", 198, 339, false, false, false, false, true); // bP - Double Click
+typeControlKey((HResource) null, "top.vhd", 'c'); // bP
+selectCodeEditor("top.vhd", 516, 113); // bP
+// Elapsed time: 16 seconds
+selectCodeEditor("top.vhd", 691, 275); // bP
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "top.xdc", 1); // m
+selectCodeEditor("top.xdc", 14, 343); // bP
+selectCodeEditor("top.xdc", 36, 244); // bP
+selectCodeEditor("top.xdc", 29, 253); // bP
+// TclEventType: FILE_SET_CHANGE
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, TOP(BEHAVIORAL) (top.vhd)]", 1, true); // D - Node
+// WARNING: HTimer (StateMonitor Timer) is taking 698ms to process. Increasing delay to 4000 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  5778 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  2954 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 3773 ms. Increasing delay to 7000 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 18370 ms. Increasing delay to 8000 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 89 MB. Current time: 6/26/26, 1:02:46 PM IST
+// WARNING: HSwingWorker (Monitor File Timestamp Swing Worker) is taking 2570 ms to process. Increasing delay to 2000 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 16201 ms. Increasing delay to 9000 ms.
+// WARNING: HSwingWorker (Monitor File Timestamp Swing Worker) is taking 3141 ms to process. Increasing delay to 3000 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  5341 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  2031 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1790 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1896 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1793 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  3795 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  3267 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  2342 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1774 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  2475 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  5530 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1979 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1652 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  2179 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  4985 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1834 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  2282 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  2239 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1912 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  5786 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 9961 ms. Increasing delay to 10000 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1723 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  2646 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1016 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  2011 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  2161 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 57 ms. Decreasing delay to 2057 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 1408 ms. Increasing delay to 4224 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 88 MB. Current time: 6/26/26, 1:32:50 PM IST
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 87 MB. Current time: 6/26/26, 2:02:53 PM IST
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 87 MB. Current time: 6/26/26, 2:32:56 PM IST
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 86 MB. Current time: 6/26/26, 3:02:59 PM IST
+// Elapsed time: 9370 seconds
+selectMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // ac
+selectMenu(PAResourceItoN.MainMenuMgr_PROJECT, "Project"); // ah
+selectMenu(PAResourceItoN.MainMenuMgr_PROJECT, "Project"); // ah
+selectMenuItem(PAResourceCommand.PACommandNames_NEW_PROJECT, "New..."); // ak
+dismissMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // ac
+// Run Command: PAResourceCommand.PACommandNames_NEW_PROJECT
+// f (cr): New Project: addNotify
+selectButton("NEXT", "Next >"); // JButton
+setText(PAResourceOtoP.ProjectNameChooser_PROJECT_NAME, "project_ov7670"); // aa
+selectButton("NEXT", "Next >"); // JButton
+selectButton("NEXT", "Next >"); // JButton
+selectButton("NEXT", "Next >"); // JButton
+selectButton("NEXT", "Next >"); // JButton
+// WARNING: HEventQueue.dispatchEvent() is taking  1224 ms.
+selectComboBox(PAResourceEtoH.FPGAChooser_FAMILY, "Artix-7", 1); // v
+// Elapsed time: 10 seconds
+selectTable(PAResourceEtoH.FPGAChooser_FPGA_TABLE, "xc7a100tcsg324-1 ; 324 ; 210 ; 63400 ; 126800 ; 135 ; 0 ; 240 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 1 ; 6 ;  ;  ;  ;  ;  ; 0.95 ; 0.95 ; 1.05", 118, "xc7a100tcsg324-1", 0); // w
+selectButton("NEXT", "Next >"); // JButton
+// am (cr): Save Project: addNotify
+selectButton("OptionPane.button", "Yes"); // JButton
+selectButton(PAResourceQtoS.SaveProjectUtils_SAVE, "Save"); // a
+// bz (cr):  Save Constraints : addNotify
+// TclEventType: PROJECT_CLOSE
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 77 MB. Current time: 6/26/26, 3:25:34 PM IST
+// bz (cr):  Create Project : addNotify
+dismissDialog("Save Project"); // am
+// Tcl Message: close_project 
+// TclEventType: FILE_SET_NEW
+// Tcl Message: create_project project_ov7670 C:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/project_ov7670 -part xc7a100tcsg324-1 
+// TclEventType: RUN_ADD
+// TclEventType: RUN_CURRENT
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_NEW
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified 
+// TclEventType: PROJECT_NEW
+// WARNING: HEventQueue.dispatchEvent() is taking  4136 ms.
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2020.2/data/ip'. 
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: create_project: Time (s): cpu = 00:00:12 ; elapsed = 00:00:10 . Memory (MB): peak = 1101.402 ; gain = 0.000 
+// Elapsed time: 11 seconds
+selectButton("FINISH", "Finish"); // JButton
+// 'g' command handler elapsed time: 56 seconds
+dismissDialog("Create Project"); // bz
+dismissDialog("New Project"); // f
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0, false); // D
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0, false, false, false, false, true, false); // D - Popup Trigger
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // ah
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // ah
+selectMenuItem(PAResourceCommand.PACommandNames_ADD_SOURCES, "Add Sources..."); // ak
+// Run Command: PAResourceCommand.PACommandNames_ADD_SOURCES
+// c (cr): Add Sources: addNotify
+selectButton("NEXT", "Next >"); // JButton
+selectButton(PAResourceQtoS.SrcChooserPanel_ADD_HDL_AND_NETLIST_FILES_TO_YOUR_PROJECT, "Add Files"); // a
+// Elapsed time: 49 seconds
+String[] filenames31467 = {"C:/Users/Dell/Downloads/OV7670-camera-main/OV7670-camera-main/rtl/cam_capture.v", "C:/Users/Dell/Downloads/OV7670-camera-main/OV7670-camera-main/rtl/cam_config.v", "C:/Users/Dell/Downloads/OV7670-camera-main/OV7670-camera-main/rtl/cam_init.v", "C:/Users/Dell/Downloads/OV7670-camera-main/OV7670-camera-main/rtl/cam_rom.v", "C:/Users/Dell/Downloads/OV7670-camera-main/OV7670-camera-main/rtl/cam_top.v", "C:/Users/Dell/Downloads/OV7670-camera-main/OV7670-camera-main/rtl/debounce.v", "C:/Users/Dell/Downloads/OV7670-camera-main/OV7670-camera-main/rtl/mem_bram.v", "C:/Users/Dell/Downloads/OV7670-camera-main/OV7670-camera-main/rtl/sccb_master.v", "C:/Users/Dell/Downloads/OV7670-camera-main/OV7670-camera-main/rtl/top.v", "C:/Users/Dell/Downloads/OV7670-camera-main/OV7670-camera-main/rtl/vga_driver.v", "C:/Users/Dell/Downloads/OV7670-camera-main/OV7670-camera-main/rtl/vga_top.v"};
+setFileChooser(filenames31467);
+selectButton("FINISH", "Finish"); // JButton
+// 'g' command handler elapsed time: 58 seconds
+dismissDialog("Add Sources"); // c
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// c (cr): Add Sources: addNotify
+// bz (c):  Add Sources  : addNotify
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+dismissDialog("Add Sources"); // bz
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// Tcl Message: update_compile_order -fileset sources_1 
+// RDIResource.RDIViews_PROPERTIES: Properties: close view
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed time: 10 seconds
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0); // D
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v)]", 1); // D
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v)]", 1, true); // D - Node
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v), OV7670_cam : cam_top (cam_top.v)]", 4); // D
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v), OV7670_cam : cam_top (cam_top.v)]", 4); // D
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v), pixel_memory : mem_bram (mem_bram.v)]", 5, false); // D
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v), pixel_memory : mem_bram (mem_bram.v)]", 5, false, false, false, false, false, true); // D - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v), clock_gen : xil_defaultlib.clk_wiz_1]", 2, false); // D
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v), clock_gen : xil_defaultlib.clk_wiz_1]", 2, false, false, false, false, true, false); // D - Popup Trigger
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // ah
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // ah
+selectMenuItem(PAResourceCommand.PACommandNames_ADD_SOURCES, "Add Sources..."); // ak
+// Run Command: PAResourceCommand.PACommandNames_ADD_SOURCES
+// c (cr): Add Sources: addNotify
+selectButton("NEXT", "Next >"); // JButton
+selectButton(PAResourceQtoS.SrcChooserPanel_ADD_HDL_AND_NETLIST_FILES_TO_YOUR_PROJECT, "Add Files"); // a
+// Elapsed time: 21 seconds
+dismissFileChooser();
+selectButton("CANCEL", "Cancel"); // JButton
+// 'g' command handler elapsed time: 27 seconds
+dismissDialog("Add Sources"); // c
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v), OV7670_cam : cam_top (cam_top.v)]", 4); // D
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v), OV7670_cam : cam_top (cam_top.v), configure_cam : cam_init (cam_init.v)]", 6); // D
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v), display_interface : vga_top (vga_top.v)]", 12); // D
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v)]", 1, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v)]", 1, true, false, false, false, false, true); // D - Double Click - Node
+// Elapsed time: 38 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "top.v", 2); // m
+selectTab((HResource) null, "PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "top.v", 2, false, true); // m - Double Click
+maximizeView(PAResourceOtoP.PAViews_BASE_WORKSPACE, "BaseWorkspace"); // N
+selectCodeEditor("top.v", 287, 307); // bP
+selectCodeEditor("top.v", 288, 307, false, false, false, false, true); // bP - Double Click
+typeControlKey((HResource) null, "top.v", 'c'); // bP
+// Elapsed time: 18 seconds
+setText(RDIResource.HCodeEditor_SEARCH_TEXT_COMBO_BOX, "o_top_xclk"); // l
+unMinimizeFrame(PAResourceOtoP.PAViews_SOURCES, "Sources"); // az
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v)]", 1); // D
+// Elapsed time: 41 seconds
+selectCodeEditor("top.v", 279, 565); // bP
+selectCodeEditor("top.v", 279, 564, false, false, false, false, true); // bP - Double Click
+typeControlKey((HResource) null, "top.v", 'v'); // bP
+typeControlKey(null, null, 'z');
+selectCodeEditor("top.v", 306, 558); // bP
+selectCodeEditor("top.v", 306, 558, false, false, false, false, true); // bP - Double Click
+// Elapsed time: 298 seconds
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 14); // D
+// Elapsed time: 189 seconds
+selectCodeEditor("top.v", 273, 301); // bP
+selectCodeEditor("top.v", 273, 301, false, false, false, false, true); // bP - Double Click
+typeControlKey((HResource) null, "top.v", 'c'); // bP
+// Elapsed time: 11 seconds
+setText(RDIResource.HCodeEditor_SEARCH_TEXT_COMBO_BOX, "o_top_xclk"); // l
+selectCodeEditor("top.v", 248, 173); // bP
+selectCodeEditor("top.v", 248, 173, false, false, false, false, true); // bP - Double Click
+typeControlKey((HResource) null, "top.v", 'c'); // bP
+// Elapsed time: 713 seconds
+selectCodeEditor("top.v", 107, 170); // bP
+selectCodeEditor("top.v", 107, 170, false, false, false, false, true); // bP - Double Click
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Project Manager, IP Catalog]", 4, false); // u
+// Run Command: PAResourceCommand.PACommandNames_CORE_GEN
+// WARNING: HEventQueue.dispatchEvent() is taking  1453 ms.
+// bz (SwingUtilities.SharedOwnerFrame):  Open IP Catalog : addNotify
+dismissDialog("Open IP Catalog"); // bz
+// [GUI Memory]: 167 MB (+2507kb) [21:19:05]
+// Elapsed time: 47 seconds
+setText("PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE_SEARCH_FIELD", "clock"); // OverlayTextField
+selectTreeTable(PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE, "Clocking Wizard ; AXI4 ; Production ; Included ; xilinx.com:ip:clk_wiz:6.0", 16, "Clocking Wizard", 0, true); // L - Node
+expandTreeTable(PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE, "Clocking Wizard ; AXI4 ; Production ; Included ; xilinx.com:ip:clk_wiz:6.0", 16); // L
+selectTreeTable(PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE, "Clocking Wizard ; AXI4 ; Production ; Included ; xilinx.com:ip:clk_wiz:6.0", 16, "Clocking Wizard", 0, true, false, false, false, false, true); // L - Double Click - Node
+// Run Command: PAResourceCommand.PACommandNames_CUSTOMIZE_CORE
+// k (cr):  Customize IP : addNotify
+// TclEventType: LOAD_FEATURE
+selectButton(RDIResource.ProgressDialog_BACKGROUND, "Background"); // a
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "top.v", 2); // m
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// r (cr): Customize IP: addNotify
+// WARNING: HEventQueue.dispatchEvent() is taking  3425 ms.
+dismissDialog("Customize IP"); // k
+// Elapsed time: 158 seconds
+selectTab(PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE, (HResource) null, "Output Clocks", 1); // cV
+selectCheckBox((HResource) null, "clk_out2", true); // g: TRUE
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// WARNING: HEventQueue.dispatchEvent() is taking  1587 ms.
+selectCheckBox((HResource) null, "clk_out3", true); // g: TRUE
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// WARNING: HEventQueue.dispatchEvent() is taking  1386 ms.
+// Elapsed time: 10 seconds
+setText("CLK OUT2 PORT", "clk_25"); // B
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// WARNING: HEventQueue.dispatchEvent() is taking  1012 ms.
+setText("CLKOUT2 REQUESTED OUT FREQ", "25.000"); // B
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// WARNING: HEventQueue.dispatchEvent() is taking  1126 ms.
+// Elapsed time: 23 seconds
+setText("CLK OUT3 PORT", "clk_24"); // B
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+selectCodeEditor("top.v", 724, 23); // bP
+// Elapsed time: 15 seconds
+selectCodeEditor("top.v", 273, 301); // bP
+selectCodeEditor("top.v", 273, 301, false, false, false, false, true); // bP - Double Click
+typeControlKey((HResource) null, "top.v", 'c'); // bP
+// HMemoryUtils.trashcanNow. Engine heap size: 1,084 MB. GUI used memory: 91 MB. Current time: 6/26/26, 3:55:38 PM IST
+// Elapsed time: 180 seconds
+setText("CLKOUT3 REQUESTED OUT FREQ", "24.000"); // B
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// TclEventType: CREATE_IP_CORE
+dismissDialog("Customize IP"); // r
+// Tcl Message: create_ip -name clk_wiz -vendor xilinx.com -library ip -version 6.0 -module_name clk_wiz_0 
+// bz (cr):  Customize IP : addNotify
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: set_property -dict [list CONFIG.CLKOUT2_USED {true} CONFIG.CLKOUT3_USED {true} CONFIG.CLK_OUT2_PORT {clk_25} CONFIG.CLK_OUT3_PORT {clk_24} CONFIG.CLKOUT2_REQUESTED_OUT_FREQ {25.000} CONFIG.CLKOUT3_REQUESTED_OUT_FREQ {24.000} CONFIG.MMCM_CLKFBOUT_MULT_F {6.000} CONFIG.MMCM_CLKIN1_PERIOD {10.0} CONFIG.MMCM_CLKIN2_PERIOD {10.0} CONFIG.MMCM_CLKOUT0_DIVIDE_F {6.000} CONFIG.MMCM_CLKOUT1_DIVIDE {24} CONFIG.MMCM_CLKOUT2_DIVIDE {25} CONFIG.NUM_OUT_CLKS {3} CONFIG.CLKOUT1_JITTER {151.366} CONFIG.CLKOUT1_PHASE_ERROR {132.063} CONFIG.CLKOUT2_JITTER {200.470} CONFIG.CLKOUT2_PHASE_ERROR {132.063} CONFIG.CLKOUT3_JITTER {202.114} CONFIG.CLKOUT3_PHASE_ERROR {132.063}] [get_ips clk_wiz_0] 
+// TclEventType: FILESET_UPDATE_IP
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: generate_target {instantiation_template} [get_files c:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/project_ov7670/project_ov7670.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] 
+// Tcl Message: INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'... 
+// aI (cr): Generate Output Products: addNotify
+dismissDialog("Customize IP"); // bz
+// TclEventType: FILE_SET_CHANGE
+selectButton(PAResourceQtoS.SimpleOutputProductDialog_GENERATE_OUTPUT_PRODUCTS_IMMEDIATELY, "Generate"); // a
+// TclEventType: DG_GRAPH_STALE
+// HOptionPane Warning: 'A background task is running. Please wait until it completes and try again. (Background Task)'
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: update_compile_order -fileset sources_1 
+selectButton("OptionPane.button", "OK"); // JButton
+selectButton(PAResourceQtoS.SimpleOutputProductDialog_GENERATE_OUTPUT_PRODUCTS_IMMEDIATELY, "Generate"); // a
+// bz (cr):  Managing Output Products : addNotify
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: generate_target all [get_files  c:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/project_ov7670/project_ov7670.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] 
+// Tcl Message: INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'... 
+// Tcl Message: INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'... 
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'... INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'... 
+// Tcl Message: catch { config_ip_cache -export [get_ips -all clk_wiz_0] } 
+// Tcl Message: export_ip_user_files -of_objects [get_files c:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/project_ov7670/project_ov7670.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet 
+// TclEventType: FILE_SET_NEW
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_ADD
+// Tcl Message: create_ip_run [get_files -of_objects [get_fileset sources_1] c:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/project_ov7670/project_ov7670.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] 
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_MODIFY
+// Tcl Message: launch_runs clk_wiz_0_synth_1 -jobs 4 
+// Tcl Message: [Fri Jun 26 15:58:22 2026] Launched clk_wiz_0_synth_1... Run output will be captured here: C:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/project_ov7670/project_ov7670.runs/clk_wiz_0_synth_1/runme.log 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+// TclEventType: PACKAGER_MESSAGE_RESET
+// TclEventType: PACKAGER_UNLOAD_CORE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// Elapsed time: 151 seconds
+selectButton("OptionPane.button", "OK"); // JButton
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed time: 352 seconds
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, clk_wiz_0 (clk_wiz_0.xci)]", 14); // D
+// A (cr): Show IP Hierarchy: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+// TclEventType: DG_GRAPH_STALE
+dismissDialog("Show IP Hierarchy"); // A
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, clk_wiz_0 (clk_wiz_0.xci), clk_wiz_0 (clk_wiz_0.v)]", 15, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, clk_wiz_0 (clk_wiz_0.xci), clk_wiz_0 (clk_wiz_0.v)]", 15, true, false, false, false, false, true); // D - Double Click - Node
+selectCodeEditor("clk_wiz_0.v", 207, 413); // G
+selectCodeEditor("clk_wiz_0.v", 206, 414, false, false, false, false, true); // G - Double Click
+typeControlKey((HResource) null, "clk_wiz_0.v", 'c'); // G
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v)]", 1, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v)]", 1, true, false, false, false, false, true); // D - Double Click - Node
+selectCodeEditor("top.v", 460, 222); // bP
+typeControlKey(null, null, 'z');
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top (top.v)]", 1); // D
+selectCodeEditor("top.v", 123, 242); // bP
+selectCodeEditor("top.v", 123, 242, false, false, false, false, true); // bP - Double Click
+typeControlKey((HResource) null, "top.v", 'v'); // bP
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, clk_wiz_0 (clk_wiz_0.xci), clk_wiz_0 (clk_wiz_0.v)]", 15, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, clk_wiz_0 (clk_wiz_0.xci), clk_wiz_0 (clk_wiz_0.v)]", 15, true, false, false, false, false, true); // D - Double Click - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, clk_wiz_0 (clk_wiz_0.xci)]", 14, true); // D - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, clk_wiz_0 (clk_wiz_0.xci)]", 14, true, false, false, false, false, true); // D - Double Click - Node
+// Run Command: PAResourceCommand.PACommandNames_RECUSTOMIZE_CORE
+// N (cr):  Re-customize IP : addNotify
+// r (cr): Re-customize IP: addNotify
+// WARNING: HEventQueue.dispatchEvent() is taking  1593 ms.
+dismissDialog("Re-customize IP"); // N
+selectTab(PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE, (HResource) null, "Output Clocks", 1); // cV
+selectCheckBox((HResource) null, "reset", false); // g: FALSE
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// WARNING: HEventQueue.dispatchEvent() is taking  1255 ms.
+selectCheckBox((HResource) null, "locked", false); // g: FALSE
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+selectCheckBox((HResource) null, "clk_out1", false); // g: FALSE
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+selectCheckBox((HResource) null, "clk_out1", true); // g: TRUE
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// WARNING: HEventQueue.dispatchEvent() is taking  1375 ms.
+selectCheckBox((HResource) null, "clk_out2", true); // g: TRUE
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+selectCheckBox((HResource) null, "clk_out3", true); // g: TRUE
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// WARNING: HEventQueue.dispatchEvent() is taking  1129 ms.
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a
+dismissDialog("Re-customize IP"); // r
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PACKAGER_OBJECT_ADD
+// TclEventType: PACKAGER_OBJECT_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// r (cr): Re-customize IP: addNotify
+// bz (r):  Re-customize IP : addNotify
+// TclEventType: FILESET_UPDATE_IP
+// Tcl Message: set_property -dict [list CONFIG.CLKOUT1_USED {true} CONFIG.CLKOUT2_USED {true} CONFIG.CLKOUT3_USED {true} CONFIG.USE_LOCKED {false} CONFIG.USE_RESET {false} CONFIG.MMCM_CLKFBOUT_MULT_F {6.000} CONFIG.MMCM_CLKIN1_PERIOD {10.0} CONFIG.MMCM_CLKIN2_PERIOD {10.0} CONFIG.MMCM_CLKOUT0_DIVIDE_F {6.000} CONFIG.MMCM_CLKOUT1_DIVIDE {24} CONFIG.MMCM_CLKOUT2_DIVIDE {25} CONFIG.NUM_OUT_CLKS {3} CONFIG.CLKOUT1_JITTER {151.366} CONFIG.CLKOUT1_PHASE_ERROR {132.063} CONFIG.CLKOUT2_JITTER {200.470} CONFIG.CLKOUT2_PHASE_ERROR {132.063}] [get_ips clk_wiz_0] 
+// [GUI Memory]: 179 MB (+4404kb) [21:36:28]
+// aI (cr): Generate Output Products: addNotify
+// TclEventType: FILE_SET_CHANGE
+dismissDialog("Re-customize IP"); // bz
+selectButton(PAResourceQtoS.SimpleOutputProductDialog_GENERATE_OUTPUT_PRODUCTS_IMMEDIATELY, "Generate"); // a
+// bz (cr):  Managing Output Products : addNotify
+// Tcl Message: generate_target all [get_files  c:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/project_ov7670/project_ov7670.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] 
+// Tcl Message: INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'... INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'... 
+selectButton(RDIResource.ProgressDialog_BACKGROUND, "Background"); // a
+selectCodeEditor("clk_wiz_0.v", 238, 530); // G
+// Tcl Message: INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'... 
+selectCodeEditor("clk_wiz_0.v", 238, 531, false, false, false, false, true); // G - Double Click
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// Tcl Message: INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'... INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'... 
+// Tcl Message: catch { config_ip_cache -export [get_ips -all clk_wiz_0] } 
+// Tcl Message: export_ip_user_files -of_objects [get_files c:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/project_ov7670/project_ov7670.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet 
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_RESET
+typeControlKey((HResource) null, "clk_wiz_0.v", 'c'); // G
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+// Tcl Message: reset_run clk_wiz_0_synth_1 
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// Tcl Message: launch_runs clk_wiz_0_synth_1 -jobs 4 
+// TclEventType: RUN_MODIFY
+// Tcl Message: [Fri Jun 26 16:08:17 2026] Launched clk_wiz_0_synth_1... Run output will be captured here: C:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_TEST/project_ov7670/project_ov7670.runs/clk_wiz_0_synth_1/runme.log 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+// TclEventType: RUN_STATUS_CHANGE
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "top.v", 2); // m
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+selectCodeEditor("top.v", 102, 326); // bP
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+selectCodeEditor("top.v", 114, 333); // bP
+selectCodeEditor("top.v", 114, 333, false, false, false, false, true); // bP - Double Click

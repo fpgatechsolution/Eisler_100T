@@ -1,0 +1,12 @@
+
+****** Webtalk v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source D:/pcb/15_EISLER_A7/ELSLER_FPGA/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.hw/webtalk/labtool_webtalk.tcl -notrace
+can't read "LER": no such variable
+    while executing
+"webtalk_add_data -client labtool -key cable -value "Digilent/EI$LER/10000000:Xilinx/linx/15000000:" -context "labtool\\usage""
+    (file "D:/pcb/15_EISLER_A7/ELSLER_FPGA/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.hw/webtalk/labtool_webtalk.tcl" line 27)
+INFO: [Common 17-206] Exiting Webtalk at Thu Jul  4 09:32:26 2024...

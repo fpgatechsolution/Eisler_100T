@@ -1,0 +1,918 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Sep 25 16:16:59 2024
+# Process ID: 23732
+# Current directory: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent6164 D:\pcb\16_EISLER_A7_V1\fpga\XADC_DEMO\EISLER_A7_XADC\EISLER_A7_XADC.xpr
+# Log file: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/vivado.log
+# Journal file: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.xpr
+CRITICAL WARNING: [Board 49-56] Problem parsing board file - C:/Xilinx/Vivado/2020.2/data/boards/board_files/pineS7/1.0/board.xml. Board will be ignored.
+Resolution: Please contact your board vendor with this message.
+INFO: [Project 1-313] Project file moved from 'D:/pcb/15_EISLER_A7/ELSLER_FPGA/XADC_DEMO/EISLER_A7_XADC' since last save.
+WARNING: [filemgmt 56-2] Default IP Output Path : Could not find the directory 'D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.gen/sources_1', nor could it be found using path 'D:/pcb/15_EISLER_A7/ELSLER_FPGA/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+WARNING: [IP_Flow 19-593] The IP 'Video Test Pattern Generator', version 8.0, is no longer found in the user IP repository C:/Xilinx/Vivado/2020.2/data/ip. It will not be included in the IP Catalog. (It used to be found at c:/Xilinx/Vivado/2020.2/data/ip/xilinx/v_tpg_v8_0.)
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2020.2/data/ip'.
+open_project: Time (s): cpu = 00:00:03 ; elapsed = 00:00:13 . Memory (MB): peak = 1180.234 ; gain = 0.000
+update_compile_order -fileset sources_1
+add_files -norecurse -scan_for_includes {D:/PINE_S7_details/PINE_S7_details/PINE_S7_TEST/project_1/project_1.srcs/sources_1/imports/sp6_star_board_test/Receiver.vhd D:/PINE_S7_details/PINE_S7_details/PINE_S7_TEST/project_1/project_1.srcs/sources_1/imports/sp6_star_board_test/Transmitter.vhd D:/PINE_S7_details/PINE_S7_details/PINE_S7_TEST/project_1/project_1.srcs/sources_1/imports/sp6_star_board_test/UART.vhd D:/PINE_S7_details/PINE_S7_details/PINE_S7_TEST/project_1/project_1.srcs/sources_1/imports/new/UART_CONTROL.vhd}
+import_files -norecurse {D:/PINE_S7_details/PINE_S7_details/PINE_S7_TEST/project_1/project_1.srcs/sources_1/imports/sp6_star_board_test/Receiver.vhd D:/PINE_S7_details/PINE_S7_details/PINE_S7_TEST/project_1/project_1.srcs/sources_1/imports/sp6_star_board_test/Transmitter.vhd D:/PINE_S7_details/PINE_S7_details/PINE_S7_TEST/project_1/project_1.srcs/sources_1/imports/sp6_star_board_test/UART.vhd D:/PINE_S7_details/PINE_S7_details/PINE_S7_TEST/project_1/project_1.srcs/sources_1/imports/new/UART_CONTROL.vhd}
+update_compile_order -fileset sources_1
+INFO: [Device 21-403] Loading part xc7a35tcsg324-1
+set_property -dict [list CONFIG.CHANNEL_ENABLE_VAUXP2_VAUXN2 {false} CONFIG.CHANNEL_ENABLE_VAUXP10_VAUXN10 {false}] [get_ips xadc_wiz_0]
+generate_target all [get_files  D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/xadc_wiz_0/xadc_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'xadc_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'xadc_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'xadc_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Miscellaneous' target for IP 'xadc_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'xadc_wiz_0'...
+catch { config_ip_cache -export [get_ips -all xadc_wiz_0] }
+export_ip_user_files -of_objects [get_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/xadc_wiz_0/xadc_wiz_0.xci] -no_script -sync -force -quiet
+reset_run xadc_wiz_0_synth_1
+launch_runs xadc_wiz_0_synth_1 -jobs 4
+[Wed Sep 25 17:29:03 2024] Launched xadc_wiz_0_synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/xadc_wiz_0_synth_1/runme.log
+export_simulation -of_objects [get_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/xadc_wiz_0/xadc_wiz_0.xci] -directory D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files/sim_scripts -ip_user_files_dir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files -ipstatic_source_dir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/modelsim} {questa=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/questa} {riviera=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/riviera} {activehdl=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+file mkdir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new
+close [ open D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/xadc_interface.v w ]
+add_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/xadc_interface.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+close [ open D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/bin_to_bcd.v w ]
+add_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/bin_to_bcd.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+FALSE
+FALSE
+create_ip -name clk_wiz -vendor xilinx.com -library ip -version 6.0 -module_name clk_wiz_0
+set_property -dict [list CONFIG.CLKOUT2_USED {true} CONFIG.CLKOUT3_USED {true} CONFIG.CLKOUT4_USED {false} CONFIG.CLKOUT2_REQUESTED_OUT_FREQ {10.000} CONFIG.CLKOUT3_REQUESTED_OUT_FREQ {5.07813} CONFIG.CLKOUT4_REQUESTED_OUT_FREQ {100} CONFIG.USE_LOCKED {false} CONFIG.USE_RESET {false} CONFIG.MMCM_CLKFBOUT_MULT_F {6.500} CONFIG.MMCM_CLKOUT0_DIVIDE_F {6.500} CONFIG.MMCM_CLKOUT1_DIVIDE {65} CONFIG.MMCM_CLKOUT2_DIVIDE {128} CONFIG.MMCM_CLKOUT3_DIVIDE {1} CONFIG.NUM_OUT_CLKS {3} CONFIG.CLKOUT1_JITTER {145.553} CONFIG.CLKOUT1_PHASE_ERROR {124.502} CONFIG.CLKOUT2_JITTER {231.613} CONFIG.CLKOUT2_PHASE_ERROR {124.502} CONFIG.CLKOUT3_JITTER {264.447} CONFIG.CLKOUT3_PHASE_ERROR {124.502} CONFIG.CLKOUT4_JITTER {147.844} CONFIG.CLKOUT4_PHASE_ERROR {124.502}] [get_ips clk_wiz_0]
+WARNING: [IP_Flow 19-3374] An attempt to modify the value of disabled parameter 'CLKOUT4_REQUESTED_OUT_FREQ' from '100.000' to '100' has been ignored for IP 'clk_wiz_0'
+generate_target {instantiation_template} [get_files d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+generate_target all [get_files  d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+export_ip_user_files -of_objects [get_files d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+launch_runs clk_wiz_0_synth_1 -jobs 4
+[Thu Sep 26 16:07:39 2024] Launched clk_wiz_0_synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/clk_wiz_0_synth_1/runme.log
+export_simulation -of_objects [get_files d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files/sim_scripts -ip_user_files_dir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files -ipstatic_source_dir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/modelsim} {questa=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/questa} {riviera=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/riviera} {activehdl=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+close [ open D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/one_s_delay.v w ]
+add_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/one_s_delay.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+reset_target all [get_files  d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+export_ip_user_files -of_objects  [get_files  d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -sync -no_script -force -quiet
+delete_ip_run [get_files -of_objects [get_fileset clk_wiz_0] d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/clk_wiz_0_synth_1
+
+INFO: [Project 1-386] Moving file 'd:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci' from fileset 'clk_wiz_0' to fileset 'sources_1'.
+generate_target all [get_files  d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP clk_wiz_0, cache-ID = 6c5fbf73976bc23e; cache size = 0.171 MB.
+export_ip_user_files -of_objects [get_files d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [Vivado 12-3453] The given sub-design is up-to-date, no action was taken.  If a run is still desired, use the '-force' option for the file:'d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci'
+export_simulation -of_objects [get_files d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files/sim_scripts -ip_user_files_dir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files -ipstatic_source_dir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/modelsim} {questa=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/questa} {riviera=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/riviera} {activehdl=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+set_property -dict [list CONFIG.CLK_OUT1_PORT {clk_out_100mhz} CONFIG.CLK_OUT2_PORT {clk_out_10mhz} CONFIG.CLK_OUT3_PORT {clk_out_5mhz}] [get_ips clk_wiz_0]
+generate_target all [get_files  d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+export_ip_user_files -of_objects [get_files d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+launch_runs clk_wiz_0_synth_1 -jobs 4
+[Thu Sep 26 16:12:36 2024] Launched clk_wiz_0_synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/clk_wiz_0_synth_1/runme.log
+export_simulation -of_objects [get_files d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files/sim_scripts -ip_user_files_dir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files -ipstatic_source_dir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/modelsim} {questa=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/questa} {riviera=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/riviera} {activehdl=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Thu Sep 26 16:20:17 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Thu Sep 26 16:20:17 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Thu Sep 26 16:24:00 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Thu Sep 26 16:24:00 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Thu Sep 26 16:27:49 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Thu Sep 26 16:27:49 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+reset_run synth_1
+launch_runs synth_1 -jobs 4
+[Thu Sep 26 16:29:42 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Thu Sep 26 16:34:22 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Thu Sep 26 16:34:22 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+reset_run synth_1
+launch_runs synth_1 -jobs 4
+[Thu Sep 26 16:35:44 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+reset_run synth_1
+launch_runs synth_1 -jobs 4
+[Thu Sep 26 16:37:06 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Thu Sep 26 16:38:15 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Thu Sep 26 16:38:15 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2020.2
+  **** Build date : Nov 18 2020 at 10:01:48
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2020.2
+  ****** Build date   : Nov 04 2020-02:32:56
+    **** Build number : 2020.2.1604437376
+      ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:00 ; elapsed = 00:00:12 . Memory (MB): peak = 1817.551 ; gain = 3.078
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/EISLERA
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Thu Sep 26 17:37:04 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Thu Sep 26 17:37:04 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+close_hw_manager
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1
+
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Thu Sep 26 17:38:58 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Thu Sep 26 17:38:58 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2020.2
+  **** Build date : Nov 18 2020 at 10:01:48
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2020.2
+  ****** Build date   : Nov 04 2020-02:32:56
+    **** Build number : 2020.2.1604437376
+      ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:00 ; elapsed = 00:00:13 . Memory (MB): peak = 3424.121 ; gain = 0.000
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Thu Sep 26 17:43:08 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Thu Sep 26 17:43:08 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Thu Sep 26 17:55:39 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Thu Sep 26 17:55:39 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Thu Sep 26 18:02:03 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Thu Sep 26 18:02:03 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Thu Sep 26 18:03:30 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Thu Sep 26 18:03:30 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Thu Sep 26 18:05:28 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Thu Sep 26 18:05:28 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/EISLERA
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Fri Sep 27 10:18:18 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Fri Sep 27 10:18:18 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+ERROR: [Labtoolstcl 44-494] There is no active target available for server at localhost.
+ Targets(s) ", jsn-linx-EISLERA" may be locked by another hw_server.
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+ERROR: [Labtoolstcl 44-494] There is no active target available for server at localhost.
+ Targets(s) ", jsn-linx-EISLERA" may be locked by another hw_server.
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/EISLERA
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+ERROR: [Labtoolstcl 44-494] There is no active target available for server at localhost.
+ Targets(s) ", jsn-linx-EISLERA" may be locked by another hw_server.
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+ERROR: [Labtoolstcl 44-494] There is no active target available for server at localhost.
+ Targets(s) ", jsn-linx-EISLERA" may be locked by another hw_server.
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Fri Sep 27 10:31:10 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Fri Sep 27 10:31:11 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/EISLERA
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+ERROR: [Labtoolstcl 44-494] There is no active target available for server at localhost.
+ Targets(s) ", jsn-linx-EISLERA" may be locked by another hw_server.
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/EISLERA
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Fri Sep 27 11:24:35 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Fri Sep 27 11:24:35 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+ERROR: [Labtoolstcl 44-494] There is no active target available for server at localhost.
+ Targets(s) ", jsn-linx-EISLERA" may be locked by another hw_server.
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Fri Sep 27 11:51:47 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Fri Sep 27 11:51:47 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Fri Sep 27 12:06:13 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Fri Sep 27 12:06:13 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Fri Sep 27 12:23:25 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Fri Sep 27 12:23:25 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+reset_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Fri Sep 27 12:25:40 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Fri Sep 27 12:25:40 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Fri Sep 27 12:32:25 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Fri Sep 27 12:32:25 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/project_EISLER_TEST/project_EISLER_TEST.runs/impl_1/hex_seven_seg.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/EISLERA
+set_property top binary_to_bcd_12bit [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'C:/Xilinx/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'binary_to_bcd_12bit' in fileset 'sim_1'...
+WARNING: [SIM-utils-52] IP component XML file does not exist: 'd:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/xadc_wiz_0/xadc_wiz_0.xml'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj binary_to_bcd_12bit_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/bin_to_bcd.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module binary_to_bcd_12bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.sim/sim_1/behav/xsim'
+"xelab -wto 18bac6f9ea0441e4bbaa6cb93389b901 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot binary_to_bcd_12bit_behav xil_defaultlib.binary_to_bcd_12bit xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 18bac6f9ea0441e4bbaa6cb93389b901 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot binary_to_bcd_12bit_behav xil_defaultlib.binary_to_bcd_12bit xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.binary_to_bcd_12bit
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot binary_to_bcd_12bit_behav
+
+****** Webtalk v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.sim/sim_1/behav/xsim/xsim.dir/binary_to_bcd_12bit_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Fri Sep 27 12:46:03 2024...
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:06 . Memory (MB): peak = 3549.770 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '6' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "binary_to_bcd_12bit_behav -key {Behavioral:sim_1:Functional:binary_to_bcd_12bit} -tclbatch {binary_to_bcd_12bit.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source binary_to_bcd_12bit.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'binary_to_bcd_12bit_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:16 . Memory (MB): peak = 3564.059 ; gain = 14.289
+add_force {/binary_to_bcd_12bit/binary_in} -radix unsigned {1642 0ns}
+run 1 us
+add_force {/binary_to_bcd_12bit/binary_in} -radix hex {1234 0ns}
+ERROR: [Simtcl 6-179] Couldn't add force for the following reason: Illegal value '1234': Object size 12 does not match size of given value 1234.
+add_force {/binary_to_bcd_12bit/binary_in} -radix hex {1234 0ns}
+ERROR: [Simtcl 6-179] Couldn't add force for the following reason: Illegal value '1234': Object size 12 does not match size of given value 1234.
+add_force {/binary_to_bcd_12bit/binary_in} -radix hex {234 0ns}
+run 1 us
+add_force {/binary_to_bcd_12bit/binary_in} -radix hex {999 0ns}
+run 1 us
+add_force {/binary_to_bcd_12bit/binary_in} -radix unsigned {1234 0ns}
+run 1 us
+close [ open D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/bin_ascii.vhd w ]
+add_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/bin_ascii.vhd
+update_compile_order -fileset sources_1
+close [ open D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/binbcd16.v w ]
+add_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/binbcd16.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1
+
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Fri Sep 27 13:17:20 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Fri Sep 27 13:17:20 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1
+
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Fri Sep 27 13:22:21 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Fri Sep 27 13:22:21 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1
+
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Fri Sep 27 13:23:38 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Fri Sep 27 13:23:38 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+update_compile_order -fileset sources_1
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1
+
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Fri Sep 27 13:34:57 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Fri Sep 27 13:34:57 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1
+
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Fri Sep 27 14:55:15 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Fri Sep 27 14:55:15 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1
+
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Fri Sep 27 15:02:14 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Fri Sep 27 15:02:14 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/EISLERA
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+close_sim: Time (s): cpu = 00:00:00 ; elapsed = 00:00:28 . Memory (MB): peak = 3568.789 ; gain = 0.387
+close_project
+open_project D:/nish/Zinky/project_test/project_test.xpr
+WARNING: [filemgmt 56-3] Board Part Repository Path: Could not find the directory 'C:/Users/ADMIN/AppData/Roaming/Xilinx/Vivado/2020.2/xhub/board_store/xilinx_board_store'.
+WARNING: [filemgmt 56-3] IP Repository Path: Could not find the directory 'D:/nish/smtpl/ip_repo'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+WARNING: [IP_Flow 19-2248] Failed to load user IP repository 'd:/nish/smtpl/ip_repo'; Can't find the specified path.
+If this directory should no longer be in your list of user repositories, go to the IP Settings dialog and remove it.
+WARNING: [IP_Flow 19-593] The IP 'Video Test Pattern Generator', version 8.0, is no longer found in the user IP repository C:/Xilinx/Vivado/2020.2/data/ip. It will not be included in the IP Catalog. (It used to be found at c:/Xilinx/Vivado/2020.2/data/ip/xilinx/v_tpg_v8_0.)
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2020.2/data/ip'.
+open_project: Time (s): cpu = 00:00:02 ; elapsed = 00:00:10 . Memory (MB): peak = 3571.637 ; gain = 2.848
+update_compile_order -fileset sources_1
+open_bd_design {D:/nish/Zinky/project_test/project_test.srcs/sources_1/bd/design_1/design_1.bd}
+Reading block design file <D:/nish/Zinky/project_test/project_test.srcs/sources_1/bd/design_1/design_1.bd>...
+Adding component instance block -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_0
+Adding component instance block -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_1
+Adding component instance block -- xilinx.com:ip:axi_interconnect:2.1 - ps7_0_axi_periph
+Adding component instance block -- xilinx.com:ip:axi_crossbar:2.1 - xbar
+Adding component instance block -- xilinx.com:ip:axi_protocol_converter:2.1 - auto_pc
+Adding component instance block -- xilinx.com:ip:axi_mmu:2.1 - s00_mmu
+Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - rst_ps7_0_50M
+Adding component instance block -- xilinx.com:ip:processing_system7:5.5 - processing_system7_0
+Adding component instance block -- xilinx.com:ip:clk_wiz:6.0 - clk_wiz_0
+Adding component instance block -- xilinx.com:ip:v_axi4s_vid_out:4.0 - v_axi4s_vid_out_0
+Adding component instance block -- xilinx.com:ip:xlconstant:1.1 - xlconstant_0
+Adding component instance block -- xilinx.com:ip:axi_interconnect:2.1 - axi_mem_intercon
+Adding component instance block -- xilinx.com:ip:axi_protocol_converter:2.1 - auto_pc
+Adding component instance block -- xilinx.com:ip:axi_dwidth_converter:2.1 - auto_us
+Adding component instance block -- xilinx.com:module_ref:rgb2tmds:1.0 - rgb2tmds_0
+Adding component instance block -- xilinx.com:module_ref:vtc_hdl:1.0 - vtc_hdl_0
+Adding component instance block -- xilinx.com:ip:axi_vdma:6.3 - axi_vdma_0
+Successfully read diagram <design_1> from block design file <D:/nish/Zinky/project_test/project_test.srcs/sources_1/bd/design_1/design_1.bd>
+open_bd_design: Time (s): cpu = 00:00:02 ; elapsed = 00:00:08 . Memory (MB): peak = 3653.441 ; gain = 81.805
+INFO: [Vivado 12-8231] Launching Vitis
+INFO: [Vivado 12-417] Running vitis
+INFO: [Vivado 12-8232] Vitis launch initiated. Please check console for any further messages.
+INFO: [Vivado 12-8231] Launching Vitis
+INFO: [Vivado 12-417] Running vitis
+INFO: [Vivado 12-8232] Vitis launch initiated. Please check console for any further messages.
+WARNING: [IP_Flow 19-474] Invalid Parameter 'Component_Name'
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+CRITICAL WARNING: [BD 41-1356] Slave segment </axi_vdma_0/S_AXI_LITE/Reg> is not assigned into address space </processing_system7_0/Data>. Please use Address Editor to either assign or exclude it.
+CRITICAL WARNING: [BD 41-1356] Slave segment </processing_system7_0/S_AXI_HP0/HP0_DDR_LOWOCM> is not assigned into address space </axi_vdma_0/Data_MM2S>. Please use Address Editor to either assign or exclude it.
+WARNING: [BD 41-1343] Reset pin /vtc_hdl_0/rst (associated clock /vtc_hdl_0/clk) is connected to reset source /rst_ps7_0_50M/peripheral_reset (synchronous to clock source /processing_system7_0/FCLK_CLK0).
+This may prevent design from meeting timing. Please add Processor System Reset module to create a reset that is synchronous to the associated clock source /processing_system7_0/FCLK_CLK1.
+CRITICAL WARNING: [BD 41-1356] Slave segment </axi_vdma_0/S_AXI_LITE/Reg> is not assigned into address space </processing_system7_0/Data>. Please use Address Editor to either assign or exclude it.
+CRITICAL WARNING: [BD 41-1356] Slave segment </processing_system7_0/S_AXI_HP0/HP0_DDR_LOWOCM> is not assigned into address space </axi_vdma_0/Data_MM2S>. Please use Address Editor to either assign or exclude it.
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+INFO: [xilinx.com:ip:axi_vdma:6.3-16] /axi_vdma_0 
+                    All clocks connected to AXI VDMA are not identical, therefore configuring AXI-VDMA in ASYNC mode.
+CRITICAL WARNING: [BD 41-237] Bus Interface property TDATA_NUM_BYTES does not match between /v_axi4s_vid_out_0/video_in(3) and /axi_vdma_0/M_AXIS_MM2S(4)
+ERROR: [BD 41-237] Bus Interface property FREQ_HZ does not match between /v_axi4s_vid_out_0/video_in(74250000) and /axi_vdma_0/M_AXIS_MM2S(100000000)
+ERROR: [BD 41-1031] Hdl Generation failed for the IP Integrator design D:/nish/Zinky/project_test/project_test.srcs/sources_1/bd/design_1/design_1.bd 
+INFO: [IP_Flow 19-7066] Running IP cache check for IP design_1_axi_vdma_0_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP design_1_processing_system7_0_1
+INFO: [IP_Flow 19-7066] Running IP cache check for IP design_1_v_axi4s_vid_out_0_0
+ERROR: [Vivado 12-4756] Launch of runs aborted due to earlier errors while preparing sub-designs for run execution.
+close_project
+open_project D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+WARNING: [IP_Flow 19-593] The IP 'Video Test Pattern Generator', version 8.0, is no longer found in the user IP repository C:/Xilinx/Vivado/2020.2/data/ip. It will not be included in the IP Catalog. (It used to be found at c:/Xilinx/Vivado/2020.2/data/ip/xilinx/v_tpg_v8_0.)
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2020.2/data/ip'.
+open_project: Time (s): cpu = 00:00:02 ; elapsed = 00:00:08 . Memory (MB): peak = 3824.285 ; gain = 0.000
+update_compile_order -fileset sources_1
+close [ open D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/bin2dec.v w ]
+add_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/bin2dec.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Mon Sep 30 16:07:34 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Mon Sep 30 16:07:34 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Mon Sep 30 16:11:15 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Mon Sep 30 16:11:15 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+create_bd_design "design_1"
+Wrote  : <D:\pcb\16_EISLER_A7_V1\fpga\XADC_DEMO\EISLER_A7_XADC\EISLER_A7_XADC.srcs\sources_1\bd\design_1\design_1.bd> 
+create_bd_design: Time (s): cpu = 00:00:01 ; elapsed = 00:00:30 . Memory (MB): peak = 3869.996 ; gain = 0.000
+update_compile_order -fileset sources_1
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:axi_fifo_mm_s:4.2 axi_fifo_mm_s_0
+endgroup
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:axis_data_fifo:2.0 axis_data_fifo_0
+endgroup
+export_ip_user_files -of_objects  [get_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/bd/design_1/design_1.bd] -no_script -reset -force -quiet
+remove_files  D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/bd/design_1/design_1.bd
+Wrote  : <D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/bd/design_1/ui/bd_1f5defd0.ui> 
+file delete -force D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/bd/design_1
+file delete -force d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.gen/sources_1/bd/design_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Mon Sep 30 17:17:40 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Mon Sep 30 17:17:40 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Mon Sep 30 17:25:08 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Mon Sep 30 17:25:08 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2020.2
+  ****** Build date   : Nov 04 2020-02:32:56
+    **** Build number : 2020.2.1604437376
+      ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:00 ; elapsed = 00:00:07 . Memory (MB): peak = 3924.016 ; gain = 0.000
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/EISLERA
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Mon Sep 30 17:30:50 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Mon Sep 30 17:30:50 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Mon Sep 30 17:43:21 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Mon Sep 30 17:43:21 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Mon Sep 30 17:50:00 2024] Launched synth_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/synth_1/runme.log
+[Mon Sep 30 17:50:00 2024] Launched impl_1...
+Run output will be captured here: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/EISLERA
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Oct  1 16:06:39 2024...

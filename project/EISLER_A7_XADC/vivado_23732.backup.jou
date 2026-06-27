@@ -1,0 +1,410 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Sep 25 16:16:59 2024
+# Process ID: 23732
+# Current directory: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent6164 D:\pcb\16_EISLER_A7_V1\fpga\XADC_DEMO\EISLER_A7_XADC\EISLER_A7_XADC.xpr
+# Log file: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/vivado.log
+# Journal file: D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.xpr
+update_compile_order -fileset sources_1
+add_files -norecurse -scan_for_includes {D:/PINE_S7_details/PINE_S7_details/PINE_S7_TEST/project_1/project_1.srcs/sources_1/imports/sp6_star_board_test/Receiver.vhd D:/PINE_S7_details/PINE_S7_details/PINE_S7_TEST/project_1/project_1.srcs/sources_1/imports/sp6_star_board_test/Transmitter.vhd D:/PINE_S7_details/PINE_S7_details/PINE_S7_TEST/project_1/project_1.srcs/sources_1/imports/sp6_star_board_test/UART.vhd D:/PINE_S7_details/PINE_S7_details/PINE_S7_TEST/project_1/project_1.srcs/sources_1/imports/new/UART_CONTROL.vhd}
+import_files -norecurse {D:/PINE_S7_details/PINE_S7_details/PINE_S7_TEST/project_1/project_1.srcs/sources_1/imports/sp6_star_board_test/Receiver.vhd D:/PINE_S7_details/PINE_S7_details/PINE_S7_TEST/project_1/project_1.srcs/sources_1/imports/sp6_star_board_test/Transmitter.vhd D:/PINE_S7_details/PINE_S7_details/PINE_S7_TEST/project_1/project_1.srcs/sources_1/imports/sp6_star_board_test/UART.vhd D:/PINE_S7_details/PINE_S7_details/PINE_S7_TEST/project_1/project_1.srcs/sources_1/imports/new/UART_CONTROL.vhd}
+update_compile_order -fileset sources_1
+set_property -dict [list CONFIG.CHANNEL_ENABLE_VAUXP2_VAUXN2 {false} CONFIG.CHANNEL_ENABLE_VAUXP10_VAUXN10 {false}] [get_ips xadc_wiz_0]
+generate_target all [get_files  D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/xadc_wiz_0/xadc_wiz_0.xci]
+catch { config_ip_cache -export [get_ips -all xadc_wiz_0] }
+export_ip_user_files -of_objects [get_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/xadc_wiz_0/xadc_wiz_0.xci] -no_script -sync -force -quiet
+reset_run xadc_wiz_0_synth_1
+launch_runs xadc_wiz_0_synth_1 -jobs 4
+wait_on_run xadc_wiz_0_synth_1
+export_simulation -of_objects [get_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/xadc_wiz_0/xadc_wiz_0.xci] -directory D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files/sim_scripts -ip_user_files_dir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files -ipstatic_source_dir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/modelsim} {questa=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/questa} {riviera=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/riviera} {activehdl=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+file mkdir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new
+close [ open D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/xadc_interface.v w ]
+add_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/xadc_interface.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+close [ open D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/bin_to_bcd.v w ]
+add_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/bin_to_bcd.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+create_ip -name clk_wiz -vendor xilinx.com -library ip -version 6.0 -module_name clk_wiz_0
+set_property -dict [list CONFIG.CLKOUT2_USED {true} CONFIG.CLKOUT3_USED {true} CONFIG.CLKOUT4_USED {false} CONFIG.CLKOUT2_REQUESTED_OUT_FREQ {10.000} CONFIG.CLKOUT3_REQUESTED_OUT_FREQ {5.07813} CONFIG.CLKOUT4_REQUESTED_OUT_FREQ {100} CONFIG.USE_LOCKED {false} CONFIG.USE_RESET {false} CONFIG.MMCM_CLKFBOUT_MULT_F {6.500} CONFIG.MMCM_CLKOUT0_DIVIDE_F {6.500} CONFIG.MMCM_CLKOUT1_DIVIDE {65} CONFIG.MMCM_CLKOUT2_DIVIDE {128} CONFIG.MMCM_CLKOUT3_DIVIDE {1} CONFIG.NUM_OUT_CLKS {3} CONFIG.CLKOUT1_JITTER {145.553} CONFIG.CLKOUT1_PHASE_ERROR {124.502} CONFIG.CLKOUT2_JITTER {231.613} CONFIG.CLKOUT2_PHASE_ERROR {124.502} CONFIG.CLKOUT3_JITTER {264.447} CONFIG.CLKOUT3_PHASE_ERROR {124.502} CONFIG.CLKOUT4_JITTER {147.844} CONFIG.CLKOUT4_PHASE_ERROR {124.502}] [get_ips clk_wiz_0]
+generate_target {instantiation_template} [get_files d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+generate_target all [get_files  d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+export_ip_user_files -of_objects [get_files d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+launch_runs clk_wiz_0_synth_1 -jobs 4
+wait_on_run clk_wiz_0_synth_1
+export_simulation -of_objects [get_files d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files/sim_scripts -ip_user_files_dir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files -ipstatic_source_dir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/modelsim} {questa=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/questa} {riviera=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/riviera} {activehdl=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+close [ open D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/one_s_delay.v w ]
+add_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/one_s_delay.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+reset_target all [get_files  d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+export_ip_user_files -of_objects  [get_files  d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -sync -no_script -force -quiet
+delete_ip_run [get_files -of_objects [get_fileset clk_wiz_0] d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+generate_target all [get_files  d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+export_ip_user_files -of_objects [get_files d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+export_simulation -of_objects [get_files d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files/sim_scripts -ip_user_files_dir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files -ipstatic_source_dir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/modelsim} {questa=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/questa} {riviera=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/riviera} {activehdl=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+set_property -dict [list CONFIG.CLK_OUT1_PORT {clk_out_100mhz} CONFIG.CLK_OUT2_PORT {clk_out_10mhz} CONFIG.CLK_OUT3_PORT {clk_out_5mhz}] [get_ips clk_wiz_0]
+generate_target all [get_files  d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+export_ip_user_files -of_objects [get_files d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+launch_runs clk_wiz_0_synth_1 -jobs 4
+wait_on_run clk_wiz_0_synth_1
+export_simulation -of_objects [get_files d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files/sim_scripts -ip_user_files_dir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files -ipstatic_source_dir D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/modelsim} {questa=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/questa} {riviera=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/riviera} {activehdl=D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+reset_run synth_1
+launch_runs synth_1 -jobs 4
+wait_on_run synth_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+reset_run synth_1
+launch_runs synth_1 -jobs 4
+wait_on_run synth_1
+reset_run synth_1
+launch_runs synth_1 -jobs 4
+wait_on_run synth_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+open_hw_manager
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+close_hw_manager
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+open_hw_manager
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+reset_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/project_EISLER_TEST/project_EISLER_TEST.runs/impl_1/hex_seven_seg.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top binary_to_bcd_12bit [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+source binary_to_bcd_12bit.tcl
+add_force {/binary_to_bcd_12bit/binary_in} -radix unsigned {1642 0ns}
+run 1 us
+add_force {/binary_to_bcd_12bit/binary_in} -radix hex {1234 0ns}
+add_force {/binary_to_bcd_12bit/binary_in} -radix hex {1234 0ns}
+add_force {/binary_to_bcd_12bit/binary_in} -radix hex {234 0ns}
+run 1 us
+add_force {/binary_to_bcd_12bit/binary_in} -radix hex {999 0ns}
+run 1 us
+add_force {/binary_to_bcd_12bit/binary_in} -radix unsigned {1234 0ns}
+run 1 us
+close [ open D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/bin_ascii.vhd w ]
+add_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/bin_ascii.vhd
+update_compile_order -fileset sources_1
+close [ open D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/binbcd16.v w ]
+add_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/binbcd16.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+close_sim
+close_project
+open_project D:/nish/Zinky/project_test/project_test.xpr
+update_compile_order -fileset sources_1
+open_bd_design {D:/nish/Zinky/project_test/project_test.srcs/sources_1/bd/design_1/design_1.bd}
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+close_project
+open_project D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.xpr
+update_compile_order -fileset sources_1
+close [ open D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/bin2dec.v w ]
+add_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/new/bin2dec.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+create_bd_design "design_1"
+update_compile_order -fileset sources_1
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:axi_fifo_mm_s:4.2 axi_fifo_mm_s_0
+endgroup
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:axis_data_fifo:2.0 axis_data_fifo_0
+endgroup
+export_ip_user_files -of_objects  [get_files D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/bd/design_1/design_1.bd] -no_script -reset -force -quiet
+remove_files  D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/bd/design_1/design_1.bd
+file delete -force D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.srcs/sources_1/bd/design_1
+file delete -force d:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.gen/sources_1/bd/design_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+open_hw_manager
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {D:/pcb/16_EISLER_A7_V1/fpga/XADC_DEMO/EISLER_A7_XADC/EISLER_A7_XADC.runs/impl_1/xadc_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]

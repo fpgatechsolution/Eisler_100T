@@ -1,0 +1,15 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Jun 25 21:39:42 2026
+# Process ID: 56144
+# Current directory: C:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_XADC/EISLER_A7_XADC.runs/xadc_wiz_0_synth_1
+# Command line: vivado.exe -log xadc_wiz_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source xadc_wiz_0.tcl
+# Log file: C:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_XADC/EISLER_A7_XADC.runs/xadc_wiz_0_synth_1/xadc_wiz_0.vds
+# Journal file: C:/Users/Dell/Documents/projects/eisler_100t/EISLER_A7_XADC/EISLER_A7_XADC.runs/xadc_wiz_0_synth_1\vivado.jou
+#-----------------------------------------------------------
+source xadc_wiz_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1117.199 ; gain = 0.000
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP xadc_wiz_0, cache-ID = 71fd87fe3f3eae5f.
+INFO: [Common 17-206] Exiting Vivado at Thu Jun 25 21:40:06 2026...
